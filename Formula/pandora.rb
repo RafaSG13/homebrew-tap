@@ -5,21 +5,21 @@
 class Pandora < Formula
   desc "Keyboard-driven terminal vault for secrets, backed by the OS keyring"
   homepage "https://github.com/RafaSG13/Pandora"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v0.6.0/pandora_0.6.0_darwin_amd64.tar.gz"
-      sha256 "ecbdf4ef2b1cd02f6fcc627e22e1116e7fe0f663a39541b9d256850ffaa9a563"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v0.7.0/pandora_0.7.0_darwin_amd64.tar.gz"
+      sha256 "e8be81e195cf5f868f7a421ece258578453cddd726b06e3bc673c8aabbdab6a6"
 
       define_method(:install) do
         bin.install "pandora"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v0.6.0/pandora_0.6.0_darwin_arm64.tar.gz"
-      sha256 "077517729967323ca75372b71a22ec2fe4644576c66f46817a17e22994d14eb3"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v0.7.0/pandora_0.7.0_darwin_arm64.tar.gz"
+      sha256 "359176006428d3ec1854f228589268101c8e979be72919b4a80b6df1a92d3ad2"
 
       define_method(:install) do
         bin.install "pandora"
@@ -29,15 +29,15 @@ class Pandora < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v0.6.0/pandora_0.6.0_linux_amd64.tar.gz"
-      sha256 "daa95983ebe64f66f37d3c8a466c2e6a3edf4ca19b66b9c5176201cd4c3c6847"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v0.7.0/pandora_0.7.0_linux_amd64.tar.gz"
+      sha256 "2ccb239a6676a754139cdd241f3e9e9e4996eaa4f93a43bc418ca84746672b5e"
       define_method(:install) do
         bin.install "pandora"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v0.6.0/pandora_0.6.0_linux_arm64.tar.gz"
-      sha256 "afd275fce79ec16032cf9febae2190041da29e84b81924fad668a8797afcc698"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v0.7.0/pandora_0.7.0_linux_arm64.tar.gz"
+      sha256 "cad659721cfeb6eab6eaa5e6c1e03ac4236b83278c0a7b5150d775305c2041a5"
       define_method(:install) do
         bin.install "pandora"
       end
