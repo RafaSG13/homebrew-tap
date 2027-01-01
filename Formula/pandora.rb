@@ -5,13 +5,13 @@
 class Pandora < Formula
   desc "Keyboard-driven terminal vault for secrets, kept in one encrypted file"
   homepage "https://github.com/RafaSG13/Pandora"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v1.1.0/pandora_1.1.0_darwin_amd64.tar.gz"
-      sha256 "0724abcc62f53dfb13fd4458445a8dd2c3438baa61520c8eb33d31d2cedda1e2"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v1.2.0/pandora_1.2.0_darwin_amd64.tar.gz"
+      sha256 "10c41d9529ee51335656ad7d5d5ac8560115d2a5fd28eb7207861ccf4122991c"
 
       define_method(:install) do
         bin.install "pandora"
@@ -20,8 +20,8 @@ class Pandora < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v1.1.0/pandora_1.1.0_darwin_arm64.tar.gz"
-      sha256 "aa8860fc18ee62d5a120dda4d95ee89e6edfe899a5f1a24baf772b8b45edaf69"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v1.2.0/pandora_1.2.0_darwin_arm64.tar.gz"
+      sha256 "b540d44ed1f2ddc6c6835d86d74a055dfd162c9697447e1e4702e695de0525a1"
 
       define_method(:install) do
         bin.install "pandora"
@@ -33,8 +33,8 @@ class Pandora < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v1.1.0/pandora_1.1.0_linux_amd64.tar.gz"
-      sha256 "1c5c60bd299a6be25e53b76e9b8f5c7dfefb37f17b9041ddf0cfa891db4a111b"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v1.2.0/pandora_1.2.0_linux_amd64.tar.gz"
+      sha256 "5be32c950b8150e82b9d7a19c2b5710e05d9851b7eca9d4476f775ef6462961c"
       define_method(:install) do
         bin.install "pandora"
         bin.install_symlink "pandora" => "pandora-askpass"
@@ -42,8 +42,8 @@ class Pandora < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RafaSG13/Pandora/releases/download/v1.1.0/pandora_1.1.0_linux_arm64.tar.gz"
-      sha256 "3b5314198536f97ed34e1ea16112427b754b13bf22bd4c35580294cdaff4d252"
+      url "https://github.com/RafaSG13/Pandora/releases/download/v1.2.0/pandora_1.2.0_linux_arm64.tar.gz"
+      sha256 "6b85ed17f59fc998d2b4f3d4553abc78d7c59ce73db8f42e9f35e733ff476f84"
       define_method(:install) do
         bin.install "pandora"
         bin.install_symlink "pandora" => "pandora-askpass"
