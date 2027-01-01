@@ -4,8 +4,8 @@
 class Minimal < Formula
   desc "Extensible terminal coding-agent harness with a Textual interface"
   homepage "https://github.com/RafaSG13/Minimal"
-  url "https://files.pythonhosted.org/packages/79/0f/04a629474dd1119c8b534c81a44b791d95a671fa32d39cbfe69b25e442cd/mnml_agent-1.1.0.tar.gz"
-  sha256 "2defb634ac9a85024db7b2c8364918df258d69840255dd793387837c568dd27f"
+  url "https://files.pythonhosted.org/packages/3f/4b/2c82995a9f5e7629b554998405a8193b7851f3cf26dc2fb682598edfb67f/mnml_agent-1.1.1.tar.gz"
+  sha256 "12dc13ea1ae0aa2e4a221c797ca6b3d17e1561ad5ac92b6383e48384226317a8"
   license "MIT"
 
   depends_on "python@3.13"
